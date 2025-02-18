@@ -5,7 +5,7 @@
 Norint naudoti SQL Jupyter Notebook aplinkoje, reikia įdiegti papildomą modulį `ipython-sql`. Tai galima padaryti naudojant komandą:
 
 ```sh
-!pip install ipython-sql
+pip install ipython-sql
 ```
 
 Alternatyviai, SQL užklausas galima vykdyti naudojant Db Browser for SQLite arba bet kurią kitą SQL duomenų bazės valdymo sistemą.
