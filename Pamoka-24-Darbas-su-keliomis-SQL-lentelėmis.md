@@ -214,3 +214,4 @@ ORDER BY last_name;
 - ``** ir agregavimo funkcijos (**``**, **``**) leidžia analizuoti duomenų pasiskirstymą.**
 - **Norint išgauti daugiau informacijos, galima naudoti papildomus filtrus **``**, **``** ir **``**.**
 
+![image](https://github.com/user-attachments/assets/bd37a853-a307-433e-aaa3-4c41cb080787)
