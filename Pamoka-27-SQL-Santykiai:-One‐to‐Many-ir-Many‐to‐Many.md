@@ -76,9 +76,9 @@ from sqlalchemy.orm import declarative_base, relationship
 engine = create_engine("sqlite:///many_to_many.db")
 Base = declarative_base()
 
-association_table = Table("association", Base.metadata,
-                          Column("coder_id", Integer, ForeignKey("koderiai.id")),
-                          Column("skill_id", Integer, ForeignKey("skillsai.id")))
+association_table = Table('association', Base.metadata,
+                          Column('coder_id', Integer, ForeignKey('coder.id')),
+                          Column('skill_id', Integer, ForeignKey('skill.id')))
 
 class Coder(Base):
     __tablename__ = "koderiai"
