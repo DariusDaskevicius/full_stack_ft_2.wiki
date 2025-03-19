@@ -1,4 +1,4 @@
-# Pamoka 5: CSS Moduliai ir Styled Components React'e
+# Pamoka 38: CSS Moduliai ir Styled Components React'e
 
 ## CSS Moduliai
 
