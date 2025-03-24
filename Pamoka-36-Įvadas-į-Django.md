@@ -109,6 +109,41 @@ blogas/
 └── migrations/       # Migracijos (DB pokyčiai)
 ```
 **Ką darome rašydami:**
+```
+python manage.py startapp blogas
+```
 
+**Ką ši komanda daro?**
+
+* Sukuria naują Django aplikaciją (funkcinį modulį).
+
+**Kodėl tai reikia daryti?**
+
+* Aplikacijos yra vietos, kur rašome visą logiką: modelius, vaizdus, šablonus.
+
+**Rezultatas:**
+
+* Turime atskirą komponentą, kurį galime naudoti net ir kituose projektuose.
+
+**Nepamiršk: aplikaciją reikia pridėti į settings.py:**
+
+```
+INSTALLED_APPS = [
+    ...
+    'blogas',
+]
+```
+
+**Serverio paleidimas**
+```
+python manage.py runserver
+```
+
+**Naršyklėje atsidaryk:**
+```
+http://127.0.0.1:8000
+```
+
+Jei viskas gerai – matysi Django sveikinimo puslapį!
 </body>
 </html>
